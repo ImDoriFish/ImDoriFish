@@ -13,7 +13,7 @@
 
 I'm a Computer Science student at the University of Illinois Chicago. Originally from Vietnam, I moved to the United States at 16 to pursue my education.
 
-I've always been interested in design, creativity, and understanding how things work. Computer science allows me to bring those interests together by building software that can solve real-world problems.
+Outside of computer science, I've always been interested in fashion, design, and creative expression. I enjoy exploring different ideas, perspectives, and ways of creating things. Computer science allows me to bring those interests together by building software that can solve real-world problems.
 
 I'm particularly interested in software engineering, full-stack development, cloud infrastructure, and DevOps. Beyond developing applications, I enjoy understanding how systems work behind the scenes, from memory management and backend architecture to testing, deployment, and automation.
 
