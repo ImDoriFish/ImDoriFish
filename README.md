@@ -82,6 +82,14 @@ A Python-based tool designed to extract data from COPPUS observation forms using
 
 **Technologies:** Python, OpenCV, NumPy, pytest, Image Processing, Data Extraction
 
+### [CPAX — Cognitive Pathway Accessibility Xtreme](https://github.com/ImDoriFish/Cpax-EVL)
+
+A real-time interactive 3D research environment designed to capture and analyze human decision-making behavior through virtual navigation tasks.
+
+**Research Achievement:** First-author poster accepted at SIGGRAPH Asia 2026.
+
+**Technologies:** Unity, C#, 3D Development, Behavioral Data Collection
+
 ---
 
 <p align="center">
